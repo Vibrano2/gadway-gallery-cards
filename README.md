@@ -1,14 +1,14 @@
-# Expanding Cards by Vibrano2
+# Gadway Gallery Cards
 
 Click a card to expand it with a smooth flex transition.
 
-**Live demo:** https://vibrano2.github.io/expanding-cards/
+**Live demo:** https://vibrano2.github.io/gadway-gallery-cards/
 
 ## Features
 
 - Flexbox animation
 - Responsive cards
-- Rebuilt and rebranded by [Vibrano2](https://github.com/Vibrano2), with security and broken-dependency fixes from a full audit.
+- Rebuilt and rebranded by Gadway Tech ([@Vibrano2](https://github.com/Vibrano2) on GitHub), with security and broken-dependency fixes from a full audit.
 
 ## Tech
 
@@ -29,4 +29,4 @@ Then visit http://localhost:8000.
 ## License
 
 MIT. See [LICENSE](LICENSE). Original project copyright Brad Traversy (Traversy Media);
-rebuild copyright Vibrano2.
+rebuild copyright Gadway Tech.
